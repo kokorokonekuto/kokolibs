@@ -1,0 +1,6 @@
+*.out
+examples/*.out
+others/*
+comment*
+examples/comment*
+*.o
